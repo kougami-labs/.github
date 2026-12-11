@@ -1,44 +1,37 @@
-<div align="left">
-
 # Kougami Labs
 
-**Local-first browser utilities, deterministic file patchers, and design-system workbenches.**
+**Local-first browser tools for lean teams. Pay once. Keep forever.**
 
-Zero-install single-file HTML tools that run completely offline in your browser — no backend servers, no account walls, and no telemetry.
+> **Works 100% Offline · Zero Accounts · Zero Cloud Uploads · Zero Monthly Seat Rent**
 
-</div>
-
----
-
-### Core Engineering Principles
-
-Every utility shipped out of Kougami Labs follows the same four local-first invariants:
-
-- **Single-file portability:** Runs directly from disk or static hosting with zero build steps, zero runtime dependencies, and zero SaaS lock-in.
-- **Deterministic safety:** File-mutating tools pair structured diffing with automatic timestamped `.bak` snapshots and Web Crypto SHA-256 read-back verification before declaring a write complete.
-- **Perceptual accuracy:** Visual and layout workbenches use audited sRGB/OKLCH gamut math, WCAG 2.1 + APCA contrast checks, and exact export geometry rather than guesswork defaults.
-- **Zero telemetry by design:** Your files, brand tokens, and drafts stay on your machine. Nothing is uploaded, tracked, or fingerprinted.
+- **Live Hub:** [kougamilabs.com](https://kougamilabs.com/)
+- **Flagship Workbench:** [Kougami Folio (Free Web Demo)](https://kougamilabs.com/folio/)
+- **LLM Index:** [kougamilabs.com/llms.txt](https://kougamilabs.com/llms.txt)
+- **Support:** [support@kougamilabs.com](mailto:support@kougamilabs.com)
 
 ---
 
-### Active Release Queue
+## Flagship #01 — Kougami Folio
 
-| Utility | Category | Architecture | Release Track |
-| :--- | :--- | :--- | :--- |
-| **Long-Context File Patcher** | Document & Vault Ops | Local File System Access API, anchored diff engine, `.bak` rollback, SHA-256 read-back, live token budgeter | Packaging (MIT Lite + Pro Kit) |
-| **Brand Forge** | Design Systems & Color | Perceptual OKLCH/sRGB gamut repair, WCAG + APCA Lc audit, CVD simulation, 60/30/10 hex bar, W3C DTCG 2025.10 JSON export | Packaging (Free Web Demo + Pro Kit) |
-| **BYO-AI Social Production Studio** | Visual Publishing & QA | Offline Canvas 2D / SVG / Vector PDF engine consuming Brand Forge JSON tokens, safe-zone templates, and caption QA linter | In Development (Open-Core) |
-| **Anti-Slop Output Linter** | Editorial & LLM QA | Client-side structural linter catching repetitive AI phrasing patterns, cadence tells, and formatting drift | Packaging (Offline HTML Utility) |
+Universal offline-first visual, social, LinkedIn carousel, and 300 DPI print studio running 100% in your browser.
 
----
-
-### Standard Workbench Stack
-
-- **Runtime:** Vanilla HTML5, CSS3, ES2023 JavaScript, HTML5 Canvas 2D, Inline SVG
-- **Browser APIs:** File System Access API, Web Crypto (`crypto.subtle` SHA-256), OffscreenCanvas
-- **Data Contracts:** Standardized JSON envelopes (`schemaVersion`, portable token bundles, W3C DTCG 2025.10)
-- **Distribution:** Open-source MIT Lite utilities on GitHub + static Cloudflare Pages demos + self-contained offline Pro kits
+- **Free Web Demo (`$0`):** Watermark-free PNG & pure SVG exports, 4 OKLCH Color Moods, Nested Honeycomb palette picker, evidence-tagged social safe zones, unified layers, offline QR block, local font upload, and Magic Wand transparency.
+- **Kougami Folio Pro (`$49` one-time · 2 devices):** Hosted offline-first PWA + downloadable forever Air-Gap HTML backup (`Kougami_Folio_Pro.html`), 2–15 slide LinkedIn Carousel PDF, 1-click Multi-Ratio ZIP, Bulk CSV/JSON Batch ZIP, 2x Retina PNG & 300 DPI print PDF, Tiled Client-Proof Watermarks, Custom Bullets, and 1 year of updates + perpetual offline fallback.
+- **Kougami Folio Studio (`$79` one-time · 4 devices):** Built for Founder + VA teams and agencies. Everything in Pro plus 4-device licensing, Zero-Login Portable Client Approval Proof Decks, Bulk Social Scheduler CSV export, and 6 drop-in industry template packs (`.folio-pack.json`).
 
 ---
 
-*Built for operators, technical writers, and independent teams who prefer tools they can inspect, audit, and run offline five years from now.*
+## Upcoming Lab Workbenches
+
+- **Kougami Color Spec (Free SEO Magnet / Wave 2):** Perceptual OKLCH & APCA-W3 contrast workbench with Honeycomb Harmony Picker, Machado CVD simulation, SVG QA checker, and W3C DTCG 2025.10 JSON export.
+- **Kougami File Patcher (Open-Source Utility):** Local File System Access API deterministic multi-block diff/patch tool for large Markdown vaults and SOP repositories with automatic `.bak` rollbacks and SHA-256 verification.
+
+---
+
+## Engineering & Privacy Guarantees
+
+- **Zero External CDNs or Trackers:** No Google Fonts, no third-party script CDNs, strict CSP headers, and zero user files ever uploaded.
+- **Physical Clean-Room Split:** Public web demos and standalone Pro offline kits are built as separate artifacts with automated 5-gate QA verification.
+- **Verifiable Offline Releases:** Every Pro Air-Gap HTML release publishes its SHA-256 checksum at [`/releases.json`](https://kougamilabs.com/releases.json) for local Airplane-Mode verification on [kougamilabs.com/#bench](https://kougamilabs.com/#bench).
+
+[Terms of Service](https://kougamilabs.com/terms/) · [Privacy Policy](https://kougamilabs.com/privacy/) · [Refund Policy](https://kougamilabs.com/refunds/)
